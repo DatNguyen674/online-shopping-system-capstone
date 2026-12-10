@@ -1,95 +1,57 @@
 # Online Shopping System Capstone
 
-## Project Overview
+## About the Project
 
-This project compares two AI-generated implementations of an online shopping system. The purpose is to evaluate how different programming approaches handle the same requirements and determine which implementation is more reliable, understandable, and maintainable.
+This is my capstone project for comparing two different programming languages and seeing how they handle the same problem.
 
-The project focuses on areas such as data validation, correctness, memory usage, error handling, and testing.
+I decided to make a simple online shopping system because it involves things like products, prices, inventory, and shopping carts.
 
-## Project Goals
+The program lets a customer:
+- View available products
+- Add products to a cart
+- Change cart quantities
+- Calculate the total price
+- Complete an order
 
-The main goals of this project are:
+It also checks for invalid quantities and products that are out of stock.
 
-- Build two implementations of an online shopping system.
-- Compare different programming approaches.
-- Check how each implementation handles valid and invalid input.
-- Test prices and quantities to make sure they follow the requirements.
-- Identify possible errors and weaknesses.
-- Decide which implementation is the better choice based on testing and evaluation.
+## The Two Versions
 
-## System Requirements
+**Candidate A - Python**
 
-The online shopping system should handle basic shopping operations while checking that the information entered by users is valid.
+This version uses functions, dictionaries, and lists. I wanted to see how a procedural approach would work for this type of program.
 
-Important requirements include:
+**Candidate B - JavaScript**
 
-- Product prices must be valid whole numbers.
-- Product quantities must be valid whole numbers.
-- Negative prices and quantities must be rejected.
-- Boolean values such as `True` and `False` must not be accepted as prices or quantities.
-- Invalid input should be handled without causing unexpected program errors.
-- The system should produce correct results when processing shopping information.
+This version uses a class to organize the shopping system. It does mostly the same things as the Python version, but the code is organized differently.
 
-## Repository Structure
+## Testing
 
-```text
-online-shopping-system-capstone/
-│
-├── candidate_a/
-│   └── First implementation
-│
-├── candidate_b/
-│   └── Second implementation
-│
-├── prompts/
-│   └── AI prompts used to generate the implementations
-│
-├── results/
-│   └── Testing and evaluation results
-│
-├── tests/
-│   └── Test cases for the implementations
-│
-└── README.md
-```
+I created separate test files for both versions.
 
-## Candidate Comparison
+The tests check things like:
+- Adding products to a cart
+- Invalid quantities
+- Calculating totals
+- Checking inventory
+- Completing purchases
 
-### Candidate A
+There are currently 10 tests in each test suite, and both passed when I ran them.
 
-Candidate A is the first implementation of the online shopping system. It is evaluated based on how well it follows the project requirements, handles input, and produces correct results.
+## Things I Could Improve
 
-### Candidate B
+There are still some things missing from this project.
 
-Candidate B is the second implementation. It is evaluated using the same requirements and tests as Candidate A so that the results can be compared fairly.
+- It does not save information after the program closes.
+- There is no real payment system.
+- It does not support multiple customers shopping at once.
+- Adding products needs to be implemented.
+- There is an issue with adding the same product multiple times and temporarily exceeding inventory.
 
-## Testing and Evaluation
-
-Both implementations are evaluated using the same testing requirements.
-
-The evaluation focuses on:
-
-1. **Correctness:** Does the program produce the expected results?
-2. **Types:** Does it handle different data types correctly?
-3. **Memory:** Does it use memory appropriately?
-4. **Error Handling:** Does it reject invalid information?
-5. **Testing:** Can the implementation be checked and verified?
-6. **Maintainability:** Is the code understandable and easy to update?
+I would like to improve these things if I had more time.
 
 ## AI Assistance
 
-AI tools were used to help generate and develop the candidate implementations.
+I used ChatGPT to help make sure the two versions of the program work and come up with test cases. I then reviewed the code and ran tests to see if the programs actually followed my requirements.
 
-The prompts used during development are saved in the `prompts/` folder. Both implementations are compared through testing rather than assuming that AI-generated code is automatically correct.
-
-## Results
-
-The results of the testing and comparison are stored in the `results/` folder.
-
-The final recommendation will be based on the testing evidence, how well each candidate follows the requirements, and the strengths and weaknesses discovered during evaluation.
-
-## Conclusion
-
-This project demonstrates that generating code with AI is only one part of software development. The code still needs to be tested, checked, and evaluated to make sure it works correctly.
-
-By comparing two implementations of the same online shopping system, this project helps show why correctness, validation, and maintainability are important when choosing a programming approach.
+The main goal was to compare the two approaches instead of just assuming the generated code was correct.
